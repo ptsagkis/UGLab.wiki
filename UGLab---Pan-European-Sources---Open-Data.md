@@ -1,6 +1,6 @@
 In order to run UGLab for any geographic area you need to follow the next steps:
 
- >####  Download _**the 100m raster resolution dataset**_ [CORINE dataset](https://land.copernicus.eu/pan-european/corine-land-cover) for the years 2000 - 2006 - 2012 - 2018.
+ >###  Download _**the 100m raster resolution dataset**_ [CORINE dataset](https://land.copernicus.eu/pan-european/corine-land-cover) for the years 2000 - 2006 - 2012 - 2018.
 To do so, you need to have a copernicus account. To get one just register to [https://land.copernicus.eu/@@register](https://land.copernicus.eu/@@register) and you should get access (this account will be used for step2 and 3 as well)
 These should be 4 different geotif files 
  - U2018_CLC2000_V2020_20u1.TIF
@@ -12,7 +12,7 @@ Download them and extract TIF files within `_uglab_source_demo_data` folder
 ![Downlaod Corine Dataset](https://raw.githubusercontent.com/ptsagkis/UGLab/master/Docs/download_corine.png)
 
 
- >####  Download the DEM file corresponding to the geographic area you are interested from [https://land.copernicus.eu/imagery-in-situ/eu-dem/eu-dem-v1.1](https://land.copernicus.eu/imagery-in-situ/eu-dem/eu-dem-v1.1)
+ >###  Download the DEM file corresponding to the geographic area you are interested from [https://land.copernicus.eu/imagery-in-situ/eu-dem/eu-dem-v1.1](https://land.copernicus.eu/imagery-in-situ/eu-dem/eu-dem-v1.1)
 Use the same account you use to complete step1. Extract dem file inside `_uglab_source_demo_data` folder.
 You also need to set the dem file name in `INPUT_DEM_FILE` variable within `uglab_demo.py` script.
 
@@ -43,7 +43,7 @@ class Constants:
 Until now you have all the necessary data manually downloaded and extracted within the `SOURCE_DATA_PATH` of UGLab.
 
 
- >#####  Create a `shapefile` with `EPSG:3857` holding a single rectangle geometry representing your study area. For the demo project this the  `MUNICH_MBR.shp` file placed within `_uglab_demo_project` folder. So place your own "study_area.shp" file within the `_uglab_demo_project` folder.
+ >###  Create a `shapefile` with `EPSG:3857` holding a single rectangle geometry representing your study area. For the demo project this the  `MUNICH_MBR.shp` file placed within `_uglab_demo_project` folder. So place your own "study_area.shp" file within the `_uglab_demo_project` folder.
 Choosing a directory other than `_uglab_demo_project` requires you to change the `PROJECT_PATH` variable exist within `uglab_demo.py` script.
 You also need to set the proper file name of your study area in  `PROJECT_SHAPE_MBR' variable. eg: Athens_mbr.shp etc
 
@@ -57,4 +57,4 @@ PROJECT_SHAPE_MBR = PROJECT_PATH + 'MUNICH_MBR.shp'
 INPUT_DEM_FILE = Constants.SOURCE_DATA_PATH + 'eu_dem_v11_E40N20.TIF'
 ```
 
-6. Thats it. You should be able to run the `uglab_demo.py` script for your own study area. 
+ >###  Thats it. You should be able to run the `uglab_demo.py` script for your own study area. 

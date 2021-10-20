@@ -55,4 +55,4 @@ PROJECT_SHAPE_MBR = PROJECT_PATH + 'MUNICH_MBR.shp'
 INPUT_DEM_FILE = Constants.SOURCE_DATA_PATH + 'eu_dem_v11_E40N20.TIF'
 ```
 
-6. Thats it. You should be able to run the `uglab_demo.py` script for your own study area. 
+6. Thats it. You should be able to run the `[uglab_demo.py](https://github.com/ptsagkis/UGLab/blob/master/uglab_demo.py)` script for your own study area. 

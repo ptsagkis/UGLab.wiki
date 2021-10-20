@@ -1,4 +1,4 @@
-In order to run UGLab for any EU geographic area you need to follow the next steps:
+In order to run UGLab for any EU geographic area you need to set up your primary data sources:
 
 ## Download Pan - European Data
 

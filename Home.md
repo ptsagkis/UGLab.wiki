@@ -4,6 +4,8 @@ It has been designed and developed with the aim of being applicable to any geogr
 
 However, with some modifications, project can be used for any geographic area on earth. 
 
+## Contents
+
  *  [Run UGLab for your own study area](https://github.com/ptsagkis/UGLab/wiki/UGLab---Pan-European-Sources---Open-Data)
  *  [UGLab process diagram](https://github.com/ptsagkis/UGLab/wiki/UGLab---Flow-diagram)
 

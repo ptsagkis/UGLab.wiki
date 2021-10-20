@@ -51,7 +51,8 @@ PROJECT_PATH = '_uglab_demo_project/'
 # this is mandatory to start. It is the MBR of your study area. Munich MBR is for demo.
 PROJECT_SHAPE_MBR = PROJECT_PATH + 'MUNICH_MBR.shp'
 # this is the DEM containing the study area.
-# Depending on your area choose and download DEM from --> https://land.copernicus.eu/imagery-in-situ/eu-dem/eu-dem-v1.1
+# Depending on your area choose and download DEM from --> 
+# https://land.copernicus.eu/imagery-in-situ/eu-dem/eu-dem-v1.1
 INPUT_DEM_FILE = Constants.SOURCE_DATA_PATH + 'eu_dem_v11_E40N20.TIF'
 ```
 

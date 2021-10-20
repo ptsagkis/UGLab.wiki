@@ -7,7 +7,7 @@ However, with some modifications, project can be used for any geographic area on
 ## Contents
 
  *  [Prerequisites](https://github.com/ptsagkis/UGLab/wiki/Prerequisites)
- *  [Run UGLab for any EU area. Pan European Open Data](https://github.com/ptsagkis/UGLab/wiki/UGLab---Pan-European-Sources---Open-Data)
+ *  [Run UGLab for any EU area. Pan European Open Data](https://github.com/ptsagkis/UGLab/wiki/Run-UGLab-for-any-EU-area.)
  *  [UGLab flow diagram](https://github.com/ptsagkis/UGLab/wiki/UGLab---Flow-diagram)
 
 

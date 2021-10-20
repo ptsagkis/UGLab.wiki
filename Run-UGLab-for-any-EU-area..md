@@ -15,8 +15,8 @@ Download them and extract TIF files within `_uglab_source_demo_data` folder
 
 
 2. Download the DEM file corresponding to the geographic area you are interested from [https://land.copernicus.eu/imagery-in-situ/eu-dem/eu-dem-v1.1](https://land.copernicus.eu/imagery-in-situ/eu-dem/eu-dem-v1.1)
-Use the same account you use to complete step1. Extract dem file inside `_uglab_source_demo_data` folder.
-You also need to set the dem file name in `INPUT_DEM_FILE` variable within `uglab_demo.py` script.
+Use the same account you used to complete step1. Extract dem file inside `_uglab_source_demo_data` folder.
+You also need to adjust the dem file name in `INPUT_DEM_FILE` variable within `uglab_demo.py` script.
 
 ![DEM download](https://raw.githubusercontent.com/ptsagkis/UGLab/master/Docs/download_dem.png)
 

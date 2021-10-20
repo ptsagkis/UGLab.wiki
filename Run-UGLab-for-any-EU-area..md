@@ -30,6 +30,9 @@ Use the same account you use to complete step1 and step2. Extract coastline shap
 4. Download GEOSTAT dataset from [https://ec.europa.eu/eurostat/web/gisco/geodata/reference-data/population-distribution-demography/geostat](https://ec.europa.eu/eurostat/web/gisco/geodata/reference-data/population-distribution-demography/geostat). Download all the 3 shp files listed and extract the contents inside `_uglab_source_demo_data` folder.
 
 
+![Geostat download](https://raw.githubusercontent.com/ptsagkis/UGLab/master/Docs/download_geostat.png)
+
+
 Fow all the above cases, you may place these files within `_uglab_source_demo_data` or any other directory within your disk. Choosing a directory other than `_uglab_source_demo_data` requires you to change the `SOURCE_DATA_PATH` constant exist within Config/Constants.py class.
 ```
 class Constants:

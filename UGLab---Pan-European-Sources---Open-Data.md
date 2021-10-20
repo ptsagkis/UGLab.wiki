@@ -1,6 +1,6 @@
 In order to run UGLab for any geographic area you need to follow the next steps:
 
- >#####  Download _**the 100m raster resolution dataset**_ [CORINE dataset](https://land.copernicus.eu/pan-european/corine-land-cover) for the years 2000 - 2006 - 2012 - 2018.
+ >####  Download _**the 100m raster resolution dataset**_ [CORINE dataset](https://land.copernicus.eu/pan-european/corine-land-cover) for the years 2000 - 2006 - 2012 - 2018.
 To do so, you need to have a copernicus account. To get one just register to [https://land.copernicus.eu/@@register](https://land.copernicus.eu/@@register) and you should get access (this account will be used for step2 and 3 as well)
 These should be 4 different geotif files 
  - U2018_CLC2000_V2020_20u1.TIF

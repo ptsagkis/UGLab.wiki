@@ -12,6 +12,8 @@ These should be 4 different geotif files
 Download them and extract TIF files within `_uglab_source_demo_data` folder
 
 ![Downlaod Corine Dataset](https://raw.githubusercontent.com/ptsagkis/UGLab/master/Docs/download_corine.png)
+
+
 2. Download the DEM file corresponding to the geographic area you are interested from [https://land.copernicus.eu/imagery-in-situ/eu-dem/eu-dem-v1.1](https://land.copernicus.eu/imagery-in-situ/eu-dem/eu-dem-v1.1)
 Use the same account you use to complete step1. Extract dem file inside `_uglab_source_demo_data` folder.
 You also need to set the dem file name in `INPUT_DEM_FILE` variable within `uglab_demo.py` script.

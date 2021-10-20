@@ -10,22 +10,20 @@ These should be 4 different geotif files
 Download them and extract TIF files within `_uglab_source_demo_data` folder
 
 ![Downlaod Corine Dataset](https://raw.githubusercontent.com/ptsagkis/UGLab/master/Docs/download_corine.png)
-
-
- >###  Download the DEM file corresponding to the geographic area you are interested from [https://land.copernicus.eu/imagery-in-situ/eu-dem/eu-dem-v1.1](https://land.copernicus.eu/imagery-in-situ/eu-dem/eu-dem-v1.1)
+2. Download the DEM file corresponding to the geographic area you are interested from [https://land.copernicus.eu/imagery-in-situ/eu-dem/eu-dem-v1.1](https://land.copernicus.eu/imagery-in-situ/eu-dem/eu-dem-v1.1)
 Use the same account you use to complete step1. Extract dem file inside `_uglab_source_demo_data` folder.
 You also need to set the dem file name in `INPUT_DEM_FILE` variable within `uglab_demo.py` script.
 
 ![DEM download](https://raw.githubusercontent.com/ptsagkis/UGLab/master/Docs/download_dem.png)
 
 
-2. Download the coastline shapefile from [https://land.copernicus.eu/imagery-in-situ/eu-hydro/eu-hydro-coastline?tab=download](https://land.copernicus.eu/imagery-in-situ/eu-hydro/eu-hydro-coastline?tab=download)
+3. Download the coastline shapefile from [https://land.copernicus.eu/imagery-in-situ/eu-hydro/eu-hydro-coastline?tab=download](https://land.copernicus.eu/imagery-in-situ/eu-hydro/eu-hydro-coastline?tab=download)
 Use the same account you use to complete step1 and step2. Extract coastline shapefile inside `_uglab_source_demo_data` folder.
 
 
 ![Coastline Download](https://raw.githubusercontent.com/ptsagkis/UGLab/master/Docs/download_coastline.png)
 
-3. Download GEOSTAT dataset from [https://ec.europa.eu/eurostat/web/gisco/geodata/reference-data/population-distribution-demography/geostat](https://ec.europa.eu/eurostat/web/gisco/geodata/reference-data/population-distribution-demography/geostat). Download all the 3 shp files listed and extract the contents inside `_uglab_source_demo_data` folder.
+4. Download GEOSTAT dataset from [https://ec.europa.eu/eurostat/web/gisco/geodata/reference-data/population-distribution-demography/geostat](https://ec.europa.eu/eurostat/web/gisco/geodata/reference-data/population-distribution-demography/geostat). Download all the 3 shp files listed and extract the contents inside `_uglab_source_demo_data` folder.
 
 
 Fow all the above cases, you may place these files within `_uglab_source_demo_data` or any other directory within your disk. Choosing a directory other than `_uglab_source_demo_data` requires you to change the `SOURCE_DATA_PATH` constant exist within Config/Constants.py class.
@@ -43,7 +41,7 @@ class Constants:
 Until now you have all the necessary data manually downloaded and extracted within the `SOURCE_DATA_PATH` of UGLab.
 
 
-4. Create a `shapefile` with `EPSG:3857` holding a single rectangle geometry representing your study area. For the demo project this the  `MUNICH_MBR.shp` file placed within `_uglab_demo_project` folder. So place your own "study_area.shp" file within the `_uglab_demo_project` folder.
+5. Create a `shapefile` with `EPSG:3857` holding a single rectangle geometry representing your study area. For the demo project this the  `MUNICH_MBR.shp` file placed within `_uglab_demo_project` folder. So place your own "study_area.shp" file within the `_uglab_demo_project` folder.
 Choosing a directory other than `_uglab_demo_project` requires you to change the `PROJECT_PATH` variable exist within `uglab_demo.py` script.
 You also need to set the proper file name of your study area in  `PROJECT_SHAPE_MBR' variable. eg: Athens_mbr.shp etc
 
@@ -57,4 +55,4 @@ PROJECT_SHAPE_MBR = PROJECT_PATH + 'MUNICH_MBR.shp'
 INPUT_DEM_FILE = Constants.SOURCE_DATA_PATH + 'eu_dem_v11_E40N20.TIF'
 ```
 
-5. Thats it. You should be able to run the `uglab_demo.py` script for your own study area. 
+6. Thats it. You should be able to run the `uglab_demo.py` script for your own study area. 

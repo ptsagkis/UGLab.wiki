@@ -18,13 +18,25 @@ Use the same account you use to complete step1. Extract dem file inside `_uglab_
 ![DEM download](https://raw.githubusercontent.com/ptsagkis/UGLab/master/Docs/download_dem.png)
 
 
-3. Download the coastline shapefile from [download coastline](https://land.copernicus.eu/imagery-in-situ/eu-hydro/eu-hydro-coastline?tab=download)
+3. Download the coastline shapefile from [https://land.copernicus.eu/imagery-in-situ/eu-hydro/eu-hydro-coastline?tab=download](https://land.copernicus.eu/imagery-in-situ/eu-hydro/eu-hydro-coastline?tab=download)
 Use the same account you use to complete step1 and step2. Extract coastline shapefile inside `_uglab_source_demo_data` folder.
 
 
 ![Coastline Download](https://raw.githubusercontent.com/ptsagkis/UGLab/master/Docs/download_coastline.png)
 
-4. Download GEOSTAT dataset from [https://ec.europa.eu/eurostat/web/gisco/geodata/reference-data/population-distribution-demography/geostat](https://ec.europa.eu/eurostat/web/gisco/geodata/reference-data/population-distribution-demography/geostat) all the 3 sip files listed and extract the contents inside 
+4. Download GEOSTAT dataset from [https://ec.europa.eu/eurostat/web/gisco/geodata/reference-data/population-distribution-demography/geostat](https://ec.europa.eu/eurostat/web/gisco/geodata/reference-data/population-distribution-demography/geostat). Download all the 3 shp files listed and extract the contents inside `_uglab_source_demo_data` folder.
 
-You may place these files within `_uglab_source_demo_data` or any other directory within your disk. Choosing a directory other than `_uglab_source_demo_data` requires you to change the `SOURCE_DATA_PATH` constant exist within Config/Constants.py 
+
+Fow all the above cases, you may place these files within `_uglab_source_demo_data` or any other directory within your disk. Choosing a directory other than `_uglab_source_demo_data` requires you to change the `SOURCE_DATA_PATH` constant exist within Config/Constants.py class.
+```
+class Constants:
+
+
+    # generic app config
+    # this is where source data exist
+    SOURCE_DATA_PATH = '_uglab_source_demo_data/'
+    SOURCE_CORINE_FILES = [
+......................
+```
+
 

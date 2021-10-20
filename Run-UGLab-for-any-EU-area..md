@@ -59,3 +59,22 @@ INPUT_DEM_FILE = Constants.SOURCE_DATA_PATH + 'eu_dem_v11_E40N20.TIF'
 ```
 
 6. **Thats it!!!!!** By now, you should be able to run the [uglab_demo.py](https://github.com/ptsagkis/UGLab/blob/master/uglab_demo.py) script for your own study area. 
+
+
+## Modify Model Parameters
+
+One of the things that you may need to adjust, as a machine learning modeler, is the `number of epochs` as well as the `batch_size` of the sample.
+
+This can be easily achieved by editing the [uglab_demo.py](https://github.com/ptsagkis/UGLab/blob/master/uglab_demo.py) script as follows:
+
+
+```
+    print('start running model job')
+    # 200 is the number of epochs
+    # 500 is the batch_size
+    ModelJob(PROJECT_PATH, 200, 500).execute()
+    print('\n finish running model job')
+```
+
+
+

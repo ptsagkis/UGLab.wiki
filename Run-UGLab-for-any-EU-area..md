@@ -9,7 +9,8 @@ These should be 4 different geotif files
  - U2018_CLC2006_V2020_20u1.TIF 
  - U2018_CLC2012_V2020_20u1.TIF
  - U2018_CLC2018_V2020_20u1.TIF
-Download them and extract TIF files within `_uglab_source_demo_data` folder
+
+Download and extract within `_uglab_source_demo_data` folder
 
 ![Downlaod Corine Dataset](https://raw.githubusercontent.com/ptsagkis/UGLab/master/Docs/download_corine.png)
 

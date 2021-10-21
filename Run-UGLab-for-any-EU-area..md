@@ -17,7 +17,7 @@ Download and extract within `_uglab_source_demo_data` folder
 
 2. Download the DEM file corresponding to the geographic area you are interested from [https://land.copernicus.eu/imagery-in-situ/eu-dem/eu-dem-v1.1](https://land.copernicus.eu/imagery-in-situ/eu-dem/eu-dem-v1.1)
 Use the same account you used to complete step1. Extract dem file inside `_uglab_source_demo_data` folder.
-You also need to adjust the dem file name in `INPUT_DEM_FILE` variable within `uglab_demo.py` script.
+You also need to adjust the dem file name in `INPUT_DEM_FILE` variable within [uglab_demo.py](https://github.com/ptsagkis/UGLab/blob/master/uglab_demo.py) script.
 
 ![DEM download](https://raw.githubusercontent.com/ptsagkis/UGLab/master/Docs/download_dem.png)
 
@@ -34,7 +34,7 @@ Use the same account you use to complete step1 and step2. Extract coastline shap
 ![Geostat download](https://raw.githubusercontent.com/ptsagkis/UGLab/master/Docs/download_geostat.png)
 
 
-Fow all the above cases, you may place these files within `_uglab_source_demo_data` or any other directory within your disk. Choosing a directory other than `_uglab_source_demo_data` requires you to change the `SOURCE_DATA_PATH` constant exist within Config/Constants.py class.
+For all the above cases, you may place these files within `_uglab_source_demo_data` or any other directory within your disk. Choosing a directory other than `_uglab_source_demo_data` requires you to change the `SOURCE_DATA_PATH` constant exist within [Config/Constants.py](https://github.com/ptsagkis/UGLab/blob/master/Config/Constants.py)  class.
 ```
 class Constants:
 

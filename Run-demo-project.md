@@ -1,4 +1,4 @@
-## Run Demo project 
+
 - Run the uglab_demo.py script within the root of the project
 
 For demonstration purposes we include a subset of the Pan -European datasets needed to run the project.

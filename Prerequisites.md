@@ -16,6 +16,10 @@ setuptools_rust: 0.12.1
  >##### keras
  >##### numpy
  >##### gdal
+ >##### ogr
+ >##### tensorflow
  >##### rtree
  >##### sklearn
  >##### matplotlib
+- Download the project and extract it locally
+- Run the uglab_demo.py script within the root of the project

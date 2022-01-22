@@ -34,7 +34,7 @@ Use the same account you use to complete step1 and step2. Extract coastline shap
 ![Geostat download](https://raw.githubusercontent.com/ptsagkis/UGLab/master/Docs/download_geostat.png)
 
 
-For all the above cases, you may place these files within `_uglab_source_demo_data` or any other directory within your disk. Choosing a directory other than `_uglab_source_demo_data` requires you to change the `SOURCE_DATA_PATH` constant exist within [Config/Constants.py](https://github.com/ptsagkis/UGLab/blob/master/Config/Constants.py)  class.
+For all the above cases, you may unzip and place file contents within `_uglab_source_demo_data` or any other directory within your disk. Choosing a directory other than `_uglab_source_demo_data` requires you to change the `SOURCE_DATA_PATH` constant exist within [Config/Constants.py](https://github.com/ptsagkis/UGLab/blob/master/Config/Constants.py)  class.
 ```
 class Constants:
 
